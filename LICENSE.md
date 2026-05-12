@@ -14,7 +14,7 @@
 2. **Unzip** to any folder of your choice
 3. **Run** the executable file
 
-## ✨ Premium Features 2026
+## ✨ Premium Features 2026:
 
 ### 🎮 Gameplay Enhancement
 - **Real-time Map Awareness** – Complete vision control
